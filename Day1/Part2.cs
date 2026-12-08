@@ -1,7 +1,7 @@
 #:project ../Shared
 using Aoc;
 
-string[] data = Common.GetFileData();
+string[] data = Common.GetFileData("1");
 
 SolvePart2();
 
