@@ -63,7 +63,7 @@ void ValidatePart(string selectedPart)
 void CheckCompletion()
 {
     Console.Clear();
-    string fileName = $"Day{selectedDay}/Part{selectedPart}/Part{selectedPart}.cs";
+    string fileName = $"Day{selectedDay}/Part{selectedPart}.cs";
     if (File.Exists(fileName))
     {
         var process = System.Diagnostics.Process.Start("dotnet", fileName);

@@ -1,20 +1,7 @@
-#:project ../../Shared
+#:project ../Shared
 using Aoc;
 
-Start.StartCommand();
-
-string[] data = File.ReadAllLines("Day1/Part1/example.txt");
-
-var (input, isExample) = Start.SolveSelection();
-
-if (isExample is false)
-{
-    data = File.ReadAllLines("Day1/Part1/input.txt");
-}
-else if (input is not null)
-{
-    data = input.Split("\r\n");
-}
+string[] data = Common.GetFileData();
 
 SolvePart1();
 
